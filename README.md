@@ -96,3 +96,37 @@ Based on the analysis performed in Excel, the following key observations were ma
 ### 📁 Files
 *   [Task 4 Report (PDF)]
 *   [Task 4 Excel Data]
+
+---
+
+## Task 5: Content Category Performance Dashboard
+
+**Objective:** Build an interactive dashboard to evaluate the performance of different content categories and provide executives with a dynamic tool for data-driven decision-making.
+
+**Tool Used:** Microsoft Power BI
+
+### 📊 Dashboard Overview
+
+**Key Features:**
+*   **KPI Cards:** Dynamic counts for Total Titles (8,790), Total Movies (6,126), Total TV Shows (2,664), and Unique Genres (513).
+*   **Interactive Slicers:** Filters for Release Year, Content Rating, and Content Type that update the entire dashboard instantly.
+*   **Visualizations:** 
+    *   *Top Content Categories:* A horizontal bar chart showing the most dominant genres.
+    *   *Global Content Distribution:* A Treemap highlighting the top content markets (US, India, UK, Pakistan).
+    *   *Content Growth:* A line chart visualizing historical release trends.
+    *   *Content Mix:* A donut chart showing the Movie vs. TV Show split.
+
+### 💡 Key Insights
+1.  **Interactivity:** The dashboard allows users to drill down into specific segments. Selecting the "TV Show" tile instantly filters the map and bar charts to show only TV Show data, revealing a much higher concentration of "TV Dramas" and "Kids' TV."
+2.  **Category Dominance:** "International Movies" and "Dramas" are the highest-performing categories overall, proving Netflix's strong push into global content.
+3.  **Visual Storytelling:** The dashboard consolidates insights from Tasks 1-4 into a single, cohesive view, demonstrating the full Business Analytics lifecycle from data cleaning to executive reporting.
+
+### 🚀 Actionable Business Recommendations
+*   **Prioritize International Dramas:** Continue investing in localized storytelling outside the US to drive global subscriber growth.
+*   **Capitalize on TV Shows:** Shift a larger portion of the budget toward multi-season TV series to reduce subscriber churn and drive binge-watching engagement.
+*   **Target the Family Gap:** Expand the Kids & Family catalog to capture household subscriptions, as mature content currently dominates the library.
+
+### 📁 Files
+*   [Task 5 Dashboard PDF]
+*   [Power BI Source File]
+*   [Task 5 Report (PDF)]
